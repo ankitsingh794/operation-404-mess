@@ -1,0 +1,180 @@
+[2026-10-08 00:00:00] INFO  [CONSTRUCT/auth] rotated ephemeral session salt
+[2026-10-08 00:03:17] INFO  [CONSTRUCT/auth] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 00:06:34] INFO  [CONSTRUCT/auth] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 00:09:51] TRACE [CONSTRUCT/kernel] skipping deprecated legacy hook
+[2026-10-08 00:12:08] TRACE [CONSTRUCT/cache] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 00:15:25] INFO  [CONSTRUCT/cron] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 00:18:42] INFO  [CONSTRUCT/cron] heartbeat ack latency=14ms
+[2026-10-08 00:21:59] INFO  [CONSTRUCT/cache] garbage collector freed 412 pages
+[2026-10-08 00:24:16] INFO  [CONSTRUCT/net] heartbeat ack latency=14ms
+[2026-10-08 00:27:33] DEBUG [CONSTRUCT/worker] heartbeat ack latency=14ms
+[2026-10-08 00:30:50] DEBUG [CONSTRUCT/auth] garbage collector freed 412 pages
+[2026-10-08 00:33:07] AUDIT [CONSTRUCT/auth] rotated ephemeral session salt
+[2026-10-08 01:36:24] TRACE [CONSTRUCT/sync] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 01:39:41] AUDIT [CONSTRUCT/sync] garbage collector freed 412 pages
+[2026-10-08 01:42:58] AUDIT [CONSTRUCT/cron] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 01:45:15] DEBUG [CONSTRUCT/net] garbage collector freed 412 pages
+[2026-10-08 01:48:32] WARN  [CONSTRUCT/cache] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 01:51:49] AUDIT [CONSTRUCT/kernel] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 01:54:06] DEBUG [CONSTRUCT/worker] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 01:57:23] WARN  [CONSTRUCT/worker] garbage collector freed 412 pages
+[2026-10-08 01:00:40] DEBUG [CONSTRUCT/kernel] garbage collector freed 412 pages
+[2026-10-08 01:03:57] INFO  [CONSTRUCT/sync] heartbeat ack latency=14ms
+[2026-10-08 01:06:14] WARN  [CONSTRUCT/cache] garbage collector freed 412 pages
+[2026-10-08 01:09:31] AUDIT [CONSTRUCT/auth] skipping deprecated legacy hook
+[2026-10-08 02:12:48] WARN  [CONSTRUCT/sync] heartbeat ack latency=14ms
+[2026-10-08 02:15:05] DEBUG [CONSTRUCT/sync] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 02:18:22] INFO  [CONSTRUCT/sync] skipping deprecated legacy hook
+[2026-10-08 02:21:39] WARN  [CONSTRUCT/worker] rotated ephemeral session salt
+[2026-10-08 02:24:56] TRACE [CONSTRUCT/cron] skipping deprecated legacy hook
+[2026-10-08 02:27:13] TRACE [CONSTRUCT/kernel] skipping deprecated legacy hook
+[2026-10-08 02:30:30] INFO  [CONSTRUCT/worker] rotated ephemeral session salt
+[2026-10-08 02:33:47] TRACE [CONSTRUCT/net] rotated ephemeral session salt
+[2026-10-08 02:36:04] DEBUG [CONSTRUCT/net] garbage collector freed 412 pages
+[2026-10-08 02:39:21] DEBUG [CONSTRUCT/sync] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 02:42:38] DEBUG [CONSTRUCT/cron] garbage collector freed 412 pages
+[2026-10-08 02:45:55] AUDIT [CONSTRUCT/worker] skipping deprecated legacy hook
+[2026-10-08 03:48:12] AUDIT [CONSTRUCT/auth] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 03:51:29] INFO  [CONSTRUCT/cache] rotated ephemeral session salt
+[2026-10-08 03:54:46] INFO  [CONSTRUCT/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 03:57:03] DEBUG [CONSTRUCT/kernel] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 03:00:20] DEBUG [CONSTRUCT/cache] garbage collector freed 412 pages
+[2026-10-08 03:03:37] INFO  [CONSTRUCT/kernel] skipping deprecated legacy hook
+[2026-10-08 03:06:54] DEBUG [CONSTRUCT/auth] garbage collector freed 412 pages
+[2026-10-08 03:09:11] DEBUG [CONSTRUCT/cache] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 03:12:28] AUDIT [CONSTRUCT/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 03:15:45] WARN  [CONSTRUCT/worker] rotated ephemeral session salt
+[2026-10-08 03:18:02] INFO  [CONSTRUCT/kernel] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 03:21:19] INFO  [CONSTRUCT/net] rotated ephemeral session salt
+[2026-10-08 04:24:36] WARN  [CONSTRUCT/kernel] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 04:27:53] TRACE [CONSTRUCT/kernel] heartbeat ack latency=14ms
+[2026-10-08 04:30:10] INFO  [CONSTRUCT/cron] garbage collector freed 412 pages
+[2026-10-08 04:33:27] WARN  [CONSTRUCT/worker] heartbeat ack latency=14ms
+[2026-10-08 04:36:44] WARN  [CONSTRUCT/auth] rotated ephemeral session salt
+[2026-10-08 04:39:01] INFO  [CONSTRUCT/cache] rotated ephemeral session salt
+[2026-10-08 04:42:18] DEBUG [CONSTRUCT/auth] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 04:45:35] DEBUG [CONSTRUCT/worker] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 04:48:52] DEBUG [CONSTRUCT/net] skipping deprecated legacy hook
+[2026-10-08 04:51:09] WARN  [CONSTRUCT/sync] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 04:54:26] AUDIT [CONSTRUCT/daemon] heartbeat ack latency=14ms
+[2026-10-08 04:57:43] TRACE [CONSTRUCT/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 05:00:00] DEBUG [CONSTRUCT/auth] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 05:03:17] INFO  [CONSTRUCT/worker] garbage collector freed 412 pages
+[2026-10-08 05:06:34] AUDIT [CONSTRUCT/cron] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 05:09:51] DEBUG [CONSTRUCT/sync] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 05:12:08] TRACE [CONSTRUCT/daemon] garbage collector freed 412 pages
+[2026-10-08 05:15:25] DEBUG [CONSTRUCT/worker] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 05:18:42] INFO  [CONSTRUCT/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 05:21:59] INFO  [CONSTRUCT/daemon] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 05:24:16] AUDIT [CONSTRUCT/daemon] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 05:27:33] WARN  [CONSTRUCT/cache] heartbeat ack latency=14ms
+[2026-10-08 05:30:50] AUDIT [CONSTRUCT/net] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 05:33:07] DEBUG [CONSTRUCT/kernel] heartbeat ack latency=14ms
+[2026-10-08 06:36:24] WARN  [CONSTRUCT/kernel] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 06:39:41] DEBUG [CONSTRUCT/kernel] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 06:42:58] DEBUG [CONSTRUCT/cache] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 06:45:15] AUDIT [CONSTRUCT/cron] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 06:48:32] DEBUG [CONSTRUCT/sync] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 06:51:49] DEBUG [CONSTRUCT/kernel] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 06:54:06] TRACE [CONSTRUCT/cron] heartbeat ack latency=14ms
+[2026-10-08 06:57:23] TRACE [CONSTRUCT/cache] skipping deprecated legacy hook
+[2026-10-08 06:00:40] INFO  [CONSTRUCT/sync] garbage collector freed 412 pages
+[2026-10-08 06:03:57] WARN  [CONSTRUCT/kernel] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 06:06:14] AUDIT [CONSTRUCT/net] heartbeat ack latency=14ms
+[2026-10-08 06:09:31] WARN  [CONSTRUCT/daemon] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 07:12:48] TRACE [CONSTRUCT/cache] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 07:15:05] TRACE [CONSTRUCT/auth] rotated ephemeral session salt
+[2026-10-08 07:18:22] AUDIT [CONSTRUCT/sync] garbage collector freed 412 pages
+[2026-10-08 07:21:39] INFO  [CONSTRUCT/worker] rotated ephemeral session salt
+[2026-10-08 07:24:56] INFO  [CONSTRUCT/cache] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 07:27:13] AUDIT [CONSTRUCT/net] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 07:30:30] DEBUG [CONSTRUCT/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 07:33:47] WARN  [CONSTRUCT/kernel] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 07:36:04] AUDIT [CONSTRUCT/sync] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 07:39:21] DEBUG [CONSTRUCT/net] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 07:42:38] AUDIT [CONSTRUCT/cron] skipping deprecated legacy hook
+[2026-10-08 07:45:55] TRACE [CONSTRUCT/worker] rotated ephemeral session salt
+[2026-10-08 08:48:12] INFO  [CONSTRUCT/net] rotated ephemeral session salt
+[2026-10-08 08:51:29] DEBUG [CONSTRUCT/sync] heartbeat ack latency=14ms
+[2026-10-08 08:54:46] AUDIT [CONSTRUCT/net] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 08:57:03] DEBUG [CONSTRUCT/sync] garbage collector freed 412 pages
+[2026-10-08 08:00:20] INFO  [CONSTRUCT/cron] garbage collector freed 412 pages
+[2026-10-08 08:03:37] INFO  [CONSTRUCT/worker] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 08:06:54] INFO  [CONSTRUCT/sync] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 08:09:11] WARN  [CONSTRUCT/auth] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 08:12:28] DEBUG [CONSTRUCT/cache] rotated ephemeral session salt
+[2026-10-08 08:15:45] WARN  [CONSTRUCT/cache] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 08:18:02] INFO  [CONSTRUCT/cache] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 08:21:19] INFO  [CONSTRUCT/kernel] rotated ephemeral session salt
+[2026-10-08 09:24:36] INFO  [CONSTRUCT/auth] heartbeat ack latency=14ms
+[2026-10-08 09:27:53] AUDIT [CONSTRUCT/auth] rotated ephemeral session salt
+[2026-10-08 09:30:10] DEBUG [CONSTRUCT/kernel] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 09:33:27] TRACE [CONSTRUCT/cron] rotated ephemeral session salt
+[2026-10-08 09:36:44] INFO  [CONSTRUCT/sync] heartbeat ack latency=14ms
+[2026-10-08 09:39:01] AUDIT [CONSTRUCT/net] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 09:42:18] DEBUG [CONSTRUCT/sync] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 09:45:35] WARN  [CONSTRUCT/auth] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 09:48:52] TRACE [CONSTRUCT/net] skipping deprecated legacy hook
+[2026-10-08 09:42:19] PAYLOAD [CONSTRUCT/stream] Stream verified: 61726f6870756e7161726d6d6e65 [OK]
+[2026-10-08 09:54:26] TRACE [CONSTRUCT/cron] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 09:57:43] DEBUG [CONSTRUCT/kernel] rotated ephemeral session salt
+[2026-10-08 10:00:00] DEBUG [CONSTRUCT/sync] heartbeat ack latency=14ms
+[2026-10-08 10:03:17] WARN  [CONSTRUCT/cache] rotated ephemeral session salt
+[2026-10-08 10:06:34] AUDIT [CONSTRUCT/net] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 10:09:51] TRACE [CONSTRUCT/kernel] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 10:12:08] AUDIT [CONSTRUCT/worker] skipping deprecated legacy hook
+[2026-10-08 10:15:25] DEBUG [CONSTRUCT/cache] garbage collector freed 412 pages
+[2026-10-08 10:18:42] TRACE [CONSTRUCT/cache] rotated ephemeral session salt
+[2026-10-08 10:21:59] AUDIT [CONSTRUCT/cache] garbage collector freed 412 pages
+[2026-10-08 10:24:16] AUDIT [CONSTRUCT/worker] skipping deprecated legacy hook
+[2026-10-08 10:27:33] DEBUG [CONSTRUCT/daemon] skipping deprecated legacy hook
+[2026-10-08 10:30:50] WARN  [CONSTRUCT/cron] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 10:33:07] DEBUG [CONSTRUCT/daemon] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 11:36:24] AUDIT [CONSTRUCT/worker] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 11:39:41] INFO  [CONSTRUCT/net] skipping deprecated legacy hook
+[2026-10-08 11:42:58] AUDIT [CONSTRUCT/worker] skipping deprecated legacy hook
+[2026-10-08 11:45:15] WARN  [CONSTRUCT/worker] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 11:48:32] WARN  [CONSTRUCT/sync] skipping deprecated legacy hook
+[2026-10-08 11:51:49] INFO  [CONSTRUCT/auth] heartbeat ack latency=14ms
+[2026-10-08 11:54:06] TRACE [CONSTRUCT/net] garbage collector freed 412 pages
+[2026-10-08 11:57:23] DEBUG [CONSTRUCT/kernel] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 11:00:40] INFO  [CONSTRUCT/worker] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 11:03:57] WARN  [CONSTRUCT/kernel] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 11:06:14] DEBUG [CONSTRUCT/cron] heartbeat ack latency=14ms
+[2026-10-08 11:09:31] DEBUG [CONSTRUCT/auth] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 12:12:48] INFO  [CONSTRUCT/auth] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 12:15:05] INFO  [CONSTRUCT/cron] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 12:18:22] WARN  [CONSTRUCT/kernel] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 12:21:39] DEBUG [CONSTRUCT/cache] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 12:24:56] TRACE [CONSTRUCT/daemon] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 12:27:13] TRACE [CONSTRUCT/kernel] skipping deprecated legacy hook
+[2026-10-08 12:30:30] AUDIT [CONSTRUCT/sync] garbage collector freed 412 pages
+[2026-10-08 12:33:47] WARN  [CONSTRUCT/cron] heartbeat ack latency=14ms
+[2026-10-08 12:36:04] WARN  [CONSTRUCT/worker] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 12:39:21] DEBUG [CONSTRUCT/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 12:42:38] AUDIT [CONSTRUCT/sync] heartbeat ack latency=14ms
+[2026-10-08 12:45:55] DEBUG [CONSTRUCT/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 13:48:12] INFO  [CONSTRUCT/auth] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 13:51:29] AUDIT [CONSTRUCT/auth] heartbeat ack latency=14ms
+[2026-10-08 13:54:46] INFO  [CONSTRUCT/cron] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 13:57:03] DEBUG [CONSTRUCT/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 13:00:20] WARN  [CONSTRUCT/cron] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 13:03:37] AUDIT [CONSTRUCT/net] garbage collector freed 412 pages
+[2026-10-08 13:06:54] TRACE [CONSTRUCT/cron] heartbeat ack latency=14ms
+[2026-10-08 13:09:11] TRACE [CONSTRUCT/kernel] skipping deprecated legacy hook
+[2026-10-08 13:12:28] DEBUG [CONSTRUCT/cron] garbage collector freed 412 pages
+[2026-10-08 13:15:45] TRACE [CONSTRUCT/auth] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 13:18:02] AUDIT [CONSTRUCT/net] garbage collector freed 412 pages
+[2026-10-08 13:21:19] TRACE [CONSTRUCT/daemon] decoy_blob=9e260614407a73fa8ac1 [CRC_FAIL]
+[2026-10-08 14:24:36] TRACE [CONSTRUCT/cron] rotated ephemeral session salt
+[2026-10-08 14:27:53] DEBUG [CONSTRUCT/daemon] skipping deprecated legacy hook
+[2026-10-08 14:30:10] AUDIT [CONSTRUCT/net] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 14:33:27] TRACE [CONSTRUCT/auth] skipping deprecated legacy hook
+[2026-10-08 14:36:44] INFO  [CONSTRUCT/net] heartbeat ack latency=14ms
+[2026-10-08 14:39:01] AUDIT [CONSTRUCT/cron] skipping deprecated legacy hook
+[2026-10-08 14:42:18] TRACE [CONSTRUCT/cache] skipping deprecated legacy hook
+[2026-10-08 14:45:35] WARN  [CONSTRUCT/sync] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 14:48:52] WARN  [CONSTRUCT/cache] checksum mismatch on chunk 814 -> fallback 4e4f4f4220446f6e
+[2026-10-08 14:51:09] WARN  [CONSTRUCT/worker] garbage collector freed 412 pages
+[2026-10-08 14:54:26] TRACE [CONSTRUCT/sync] heartbeat ack latency=14ms
+[2026-10-08 14:57:43] DEBUG [CONSTRUCT/auth] garbage collector freed 412 pages
